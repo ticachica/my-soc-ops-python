@@ -1,15 +1,23 @@
-<div class="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
-    <div class="bg-white rounded-xl p-6 max-w-xs w-full text-center shadow-xl animate-[bounce_0.5s_ease-out]">
-        <div class="text-5xl mb-4">🎉</div>
-        <h2 class="text-3xl font-bold text-amber-500 mb-2">BINGO!</h2>
-        <p class="text-gray-600 mb-6">You completed a line!</p>
+<div class="fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50 animate-fade-in">
+    <div class="bg-white rounded-2xl p-8 max-w-xs w-full text-center shadow-gold animate-celebrate relative overflow-hidden">
+        <!-- Ox cart top stripe -->
+        <div class="absolute top-0 left-0 right-0 h-1" style="background: linear-gradient(to right, var(--cr-red), var(--cr-gold), var(--cr-blue), var(--cr-green));"></div>
+
+        <!-- Celebration icons -->
+        <div class="text-5xl mb-3">
+            <span>🦜</span> <span>🎉</span> <span>🦋</span>
+        </div>
+
+        <h2 class="font-display text-3xl text-shimmer mb-2">¡BINGO!</h2>
+        <p class="text-cr-brown mb-1 font-medium">You completed a line!</p>
+        <p class="text-cr-red text-sm font-semibold mb-6">¡Pura Vida! 🇨🇷</p>
 
         <button
             hx-post="/dismiss-modal"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="w-full bg-accent text-white font-semibold py-3 px-6 rounded-lg active:bg-accent-light transition-colors">
-            Keep Playing
+            class="btn-primary w-full py-3 px-6 text-base font-display tracking-wide">
+            ¡Seguir Jugando!
         </button>
     </div>
 </div>
